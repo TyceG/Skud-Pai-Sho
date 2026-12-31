@@ -1,5 +1,5 @@
 {
-  "app": "app-4",
+  "app": "app-5",
   "net": { "name": "gen0029", "file": "nets/gen0029.skudnet" },
   "levels": [
     { "id": "beginner", "name": "Beginner", "sims": 1, "random": 0.5, "elo": 800 },
