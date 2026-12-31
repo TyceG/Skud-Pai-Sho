@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f2a24">
+<title>Skud Pai Sho vs SkudZero</title>
+<meta name="description" content="Play Skud Pai Sho in your browser against SkudZero, a self-taught AI, or against a friend on the same device.">
+<style>body{margin:0;background:#1f2a24;color:#efe9da;font:16px system-ui,sans-serif}#boot{padding:40px 20px;text-align:center;opacity:.8}</style>
+</head>
+<body>
+<div id="boot">Loading Skud Pai Sho…</div>
+<script>
+// Loader. Every release lives in its own folder (app-1, app-2, …) and every network has its own file, and nothing is
+// ever overwritten, so a game that is already open keeps working while a new version is published.
+// latest.json (never cached) names the newest release; a game in progress keeps the release and network it began with.
+(async () => {
+  let latest;
+  try { latest = await (await fetch('latest.json?t=' + Date.now(), { cache: 'no-store' })).json(); }
+  catch (e) { document.getElementById('boot').textContent = 'Could not load the game. Check your connection and refresh.'; return; }
+  let app = latest.app;
+  try { const saved = JSON.parse(localStorage.getItem('skud.game') || 'null'); if (saved && !saved.over && saved.app) app = saved.app; } catch (e) {}
+  window.SKUD_LATEST = latest; window.SKUD_APP = app;
+  const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = app + '/style.css'; document.head.appendChild(css);
+  const js = document.createElement('script'); js.src = app + '/app.js'; document.body.appendChild(js);
+})();
+</script>
+</body>
+</html>

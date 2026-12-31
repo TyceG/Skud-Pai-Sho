@@ -1,0 +1,12 @@
+{
+  "app": "app-1",
+  "net": { "name": "gen0029", "file": "nets/gen0029.skudnet" },
+  "levels": [
+    { "id": "beginner", "name": "Beginner", "sims": 1, "random": 0.5, "elo": 800 },
+    { "id": "casual", "name": "Casual", "sims": 1, "random": 0.2, "elo": 1050 },
+    { "id": "intermediate", "name": "Intermediate", "sims": 1, "elo": 1250 },
+    { "id": "strong", "name": "Strong", "sims": 32, "elo": 1400 },
+    { "id": "expert", "name": "Expert", "sims": 128, "elo": 1500 },
+    { "id": "full", "name": "Full strength", "sims": 400, "elo": 1550 }
+  ]
+}
