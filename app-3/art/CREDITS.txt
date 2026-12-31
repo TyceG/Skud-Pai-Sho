@@ -1,0 +1,4 @@
+Tile and board art: "The Garden Gate Gyatso" tiles and "The Garden Gate" board (the default look of
+The Garden Gate, https://skudpaisho.com), taken from https://github.com/thejambi/SkudPaiSho, which is licensed
+under the GNU General Public License v3.0 (full text in LICENSE-GPL-3.0.txt).
+Tile images were resized to 160x160 pixels and saved as WebP to load faster; otherwise unchanged.
