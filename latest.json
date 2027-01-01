@@ -1,6 +1,6 @@
 {
   "app": "app-6",
-  "net": { "name": "gen0038", "file": "nets/gen0038.skudnet" },
+  "net": { "name": "gen0041", "file": "nets/gen0041.skudnet" },
   "levels": [
     { "id": "beginner", "name": "Beginner", "sims": 1, "random": 0.5, "elo": 800 },
     { "id": "casual", "name": "Casual", "sims": 1, "random": 0.2, "elo": 1050 },
